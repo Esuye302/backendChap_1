@@ -15,5 +15,8 @@
     "url": "https://github.com/Esuye302/backendChap_1/issues"
   },
   "homepage": "https://github.com/Esuye302/backendChap_1#readme",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
